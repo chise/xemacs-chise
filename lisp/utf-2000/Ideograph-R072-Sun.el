@@ -121,9 +121,21 @@
      ((=>ucs@component	  . #x4E14)	; &A-compU+4E14;
       (=>iwds-1		  .  0114)	; &A-compU+4E14;
       ))
+    (<-denotational@usage
+     ((==>ucs@bucs	  . #x65E6)	; &BUCS+65E6;
+      ))
     (ideographic-radical . 72)	; ⽇
     (ideographic-strokes . 1)
     (total-strokes	 . 5)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER ABOVE TO BELOW")
+      (=ucs		  . #x2FF1)	; ⿱
+      )
+     ((=ucs		  . #x65E5)	; 日
+      )
+     ((=ucs		  . #x4E00)	; 一
+      ))
+    (sound@ja/on	"taN")
     (=ucs		. #x65E6)	; 旦
     (=adobe-japan1-0	. 02932)	; &I-AJ1-02932;
     (=jis-x0208		. #x4336)	; &I-J90-4336; [35-22]
@@ -136,7 +148,77 @@
     (=gt-k		. 00977)	; &I-GT-K00977;
     (=gt-pj-1		. #x4336)	; &I-GT-17363; [35-22]
     (=daikanwa		. 13734)	; &I-M-13734;
+    (=daijiten		. 04447)	; &I-DJT-04447;
     (=shinjigen		.  3265)	; 旦
+    (<-interchangeable
+     ((=ucs		  . #x601B)	; 怛
+      (=daikanwa	  . 10458)	; &I-M-10458;
+      ))
+    (<-interchangeable$_1*sources
+     maoshi-shu daikanwa)
+    (<-interchangeable*sources
+     maoshi-shu daikanwa)
+    (<-interchangeable@wrong
+     ((name		  . "CJK COMPATIBILITY IDEOGRAPH-FA19")
+      (=ucs		  . #xFA19)	; 神
+      (=daikanwa	  . 24673)	; &I-M-24673;
+      ))
+    (<-interchangeable@wrong$_1*sources
+     liji-zhu daikanwa)
+    (<-interchangeable@wrong*sources
+     liji-zhu daikanwa)
+    (->subsumptive
+     ((=>>ucs@unicode	  . #x65E6)	; &G-AJ1-02932;
+      (=>>adobe-japan1-0  . 02932)	; &G-AJ1-02932;
+      (=>>jis-x0208	  . #x4336)	; &G-AJ1-02932; [35-22]
+      (=>>cns11643-1	  . #x4659)	; &G-AJ1-02932; [38-57]
+      (=>>jis-x0213-1	  . #x4336)	; &G-AJ1-02932; [35-22]
+      (=>>gt		  . 17363)	; &G-AJ1-02932;
+      (=>>gt-k		  . 00977)	; &G-AJ1-02932;
+      (=>>daikanwa	  . 13734)	; &G-AJ1-02932;
+      (->subsumptive
+       ((==ucs@unicode	    . #x65E6)	; &g2-AJ1-02932;
+	(==adobe-japan1-0   . 02932)	; &g2-AJ1-02932;
+	(==gb2312	    . #x3529)	; &g2-AJ1-02932; [21-09]
+	(==ks-x1001	    . #x5329)	; &g2-AJ1-02932; [51-09]
+	(==jis-x0208	    . #x4336)	; &g2-AJ1-02932; [35-22]
+	(==cns11643-1	    . #x4659)	; &g2-AJ1-02932; [38-57]
+	(==jis-x0213-1	    . #x4336)	; &g2-AJ1-02932; [35-22]
+	(==gt		    . 17363)	; &g2-AJ1-02932;
+	(==gt-k		    . 00977)	; &g2-AJ1-02932;
+	(==daikanwa	    . 13734)	; &g2-AJ1-02932;
+	(==daijiten	    . 04447)	; &g2-AJ1-02932;
+	(==shinjigen	    .  3265)	; &g2-AJ1-02932;
+	(->subsumptive
+	 ((===daikanwa	      . 13734)	; &R-M-13734;
+	  )
+	 ((===daijiten	      . 04447)	; &R-DJT-04447;
+	  )
+	 ((===jis-x0208	      . #x4336)	; &R-J0-4336; [35-22]
+	  (===jis-x0213-1     . #x4336)	; &R-J0-4336; [35-22]
+	  )
+	 ((===adobe-japan1-0  . 02932)	; &R-AJ1-02932;
+	  )
+	 ((===cns11643-1      . #x4659)	; &R-C1-4659; [38-57]
+	  )
+	 ((===gt	      . 17363)	; &R-GT-17363;
+	  (===gt-k	      . 00977)	; &R-GT-17363;
+	  )
+	 ((===ucs@ks	      . #x65E6)	; &R-K0-5329;
+	  (===ks-x1001	      . #x5329)	; &R-K0-5329; [51-09]
+	  )
+	 ((===ucs@unicode     . #x65E6)	; &R-UU+65E6;
+	  ))
+	))
+      )
+     ((ideographic-radical . 1)	; ⼀
+      (ideographic-strokes . 4)
+      (total-strokes	   . 5)
+      (=daijiten	  . 00021)	; &DJT-00021;
+      (->subsumptive
+       ((==daijiten	    . 00021)	; &g2-DJT-00021;
+	))
+      ))
     ))
 (define-char
   '((ideographic-radical . 72)	; ⽇
@@ -245,7 +327,31 @@
       ))
     ))
 (define-char
-  '((ideographic-radical . 72)	; ⽇
+  '((<-denotational@usage
+     ((==>ucs@bucs	  . #x820A)	; &BUCS+820A;
+      )
+     ((==>daijiten	  . 09619)	; &A2-DJT-09619;
+      ))
+    (ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 1)
+    (total-strokes	 . 5)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=>ucs@component	  . #x4E3F)	; &A-compU+4E3F;
+      )
+     ((=>ucs@component	  . #x65E5)	; &A-compU+65E5;
+      (=>iwds-1		  .  0118)	; &A-compU+65E5;
+      ))
+    (sound@ja/on	"kIu")
+    (=ucs		. #x65E7)	; 旧
+    ))
+(define-char
+  '((<-denotational
+     ((=ucs		  . #x65E7)	; 旧
+      ))
+    (ideographic-radical . 72)	; ⽇
     (ideographic-strokes . 1)
     (total-strokes	 . 5)
     (ideographic-structure
@@ -256,8 +362,8 @@
       )
      ((=ucs		  . #x65E5)	; 日
       ))
-    (=ucs		. #x65E7)	; 旧
-    (=adobe-japan1-0	. 01670)	; &I-AJ1-01670;
+    (=ucs@unicode	. #x65E7)	; &AJ1-01670;
+    (=adobe-japan1-0	. 01670)	; &AJ1-01670;
     (=jis-x0208		. #x356C)	; &I-J90-356C; [21-76]
     (=gb2312		. #x3E49)	; &I-G0-3E49; [30-41]
     (=cns11643-3	. #x2251)	; &I-C3-2251; [02-49]
@@ -266,12 +372,34 @@
     (=gt-k		. 00911)	; &I-GT-K00911;
     (=gt-pj-1		. #x356C)	; &I-GT-17360; [21-76]
     (=daikanwa		. 13737)	; &I-M-13737;
-    (=shinjigen		.  8973)	; 旧
+    (=daijiten		. 04449)	; &I-DJT-04449;
+    (=shinjigen		.  8973)	; &AJ1-01670;
     (<-simplified@JP/Jouyou
      ((=ucs@unicode	  . #x820A)	; &MJ021340;
       (=mj		  . 021340)	; &MJ021340;
       (=jis-x0208	  . #x6751)	; &I-J90-6751; [71-49]
       ))
+    (<-vulgar
+     ((=ucs@cns		  . #x820A)	; &MJ021341;
+      (=mj		  . 021341)	; &MJ021341;
+      (=daikanwa	  . 30249)	; &I-M-30249;
+      )
+     ((=ucs@unicode	  . #x81FC)	; &MJ021316;
+      (=mj		  . 021316)	; &MJ021316;
+      (=daikanwa	  . 30173)	; &I-M-30173;
+      )
+     ((=ucs@unicode	  . #x8205)	; &AJ1-06298;
+      (=adobe-japan1-0	  . 06298)	; &AJ1-06298;
+      (=daikanwa	  . 30208)	; &I-M-30208;
+      ))
+    (<-vulgar$_1*sources
+     songyuan-yilai-suzipu daikanwa)
+    (<-vulgar$_2*sources
+     songyuan-yilai-suzipu daikanwa)
+    (<-vulgar$_3*sources
+     songyuan-yilai-suzipu daikanwa)
+    (<-vulgar*sources
+     songyuan-yilai-suzipu daikanwa)
     (->subsumptive
      ((==ucs@unicode	  . #x65E7)	; &g2-AJ1-01670;
       (==adobe-japan1-0	  . 01670)	; &g2-AJ1-01670;
@@ -282,9 +410,12 @@
       (==gt		  . 17360)	; &g2-AJ1-01670;
       (==gt-k		  . 00911)	; &g2-AJ1-01670;
       (==daikanwa	  . 13737)	; &g2-AJ1-01670;
+      (==daijiten	  . 04449)	; &g2-AJ1-01670;
       (==shinjigen	  .  8973)	; &g2-AJ1-01670;
       (->subsumptive
        ((===daikanwa	    . 13737)	; &R-M-13737;
+	)
+       ((===daijiten	    . 04449)	; &R-DJT-04449;
 	)
        ((===jis-x0208	    . #x356C)	; &R-J0-356C; [21-76]
 	(===jis-x0213-1	    . #x356C)	; &R-J0-356C; [21-76]
@@ -313,6 +444,24 @@
      ((=ucs		  . #x200CA)	; 𠃊
       )
      ((=ucs		  . #x2053C)	; 𠔼
+      ))
+    (=>ucs-itaiji-002	. #x65E7)	; &A-U-i002+65E7;
+    ))
+(define-char
+  '((<-denotational
+     ((=>ucs-itaiji-002	  . #x65E7)	; &A-U-i002+65E7;
+      ))
+    (ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 1)
+    (total-strokes	 . 5)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER SURROUND FROM LOWER LEFT")
+      (=ucs		  . #x2FFA)	; ⿺
+      )
+     ((=ucs@iso		  . #x200CA)	; &CDP-8C7B;
+      (=big5-cdp	  . #x8C7B)	; &CDP-8C7B;
+      )
+     ((=ucs-var-003	  . #x2053C)	; &U-v003+2053C;
       ))
     (=ucs-itaiji-002	. #x65E7)	; &U-i002+65E7;
     (<-formed@component
@@ -1479,7 +1628,7 @@
      ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER ABOVE TO BELOW")
       (=ucs		  . #x2FF1)	; ⿱
       )
-     ((=gt-k		  . 00264)	; &GT-K00264;
+     ((=ucs		  . #x2CEA2)	; 𬺢
       )
      ((=ucs		  . #x65E5)	; 日
       ))
@@ -1751,7 +1900,12 @@
     (=cns11643-5	. #x2443)	; &C5-2443; [04-35]
     ))
 (define-char
-  '((ideographic-radical . 72)	; ⽇
+  '((<-denotational@usage
+     ((==>daijiten	  . 04463)	; &A2-DJT-04463;
+      )
+     ((==>ucs@bucs	  . #x7684)	; &BUCS+7684;
+      ))
+    (ideographic-radical . 72)	; ⽇
     (ideographic-strokes . 3)
     (total-strokes	 . 7)
     (ideographic-structure
@@ -1762,6 +1916,8 @@
       )
      ((=ucs		  . #x52FA)	; 勺
       ))
+    (sound@ja/on/go	"tyaku")
+    (sound@ja/on/kan	"teki")
     (=ucs		. #x65F3)	; 旳
     (=big5		. #xCAFA)	; &I-B-CAFA;
     ))
@@ -1786,35 +1942,32 @@
      ((=ucs@unicode	  . #x7684)	; &AJ1-03108;
       (=adobe-japan1-0	  . 03108)	; &AJ1-03108;
       (=jis-x0208	  . #x452A)	; &I-J90-452A; [37-10]
+      (=daikanwa	  . 22692)	; &I-M-22692;
       (=shinjigen	  .  5199)	; &AJ1-03108;
       ))
+    (<-original$_1*sources
+     jiyun zhengzitong daikanwa shinjigen)
     (<-original*sources
-     shinjigen)
-    (->subsumptive
-     ((ideographic-structure
-       ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
-	(=ucs		    . #x2FF0)	; ⿰
-	)
-       ((==mj		    . 013152)	; &g2-MJ013152;
-	)
-       ((==ucs@iso	    . #x2F828)	; &g2-MJ007744;
-	(==ucs@ks	    . #x52FA)	; &g2-MJ007744;
-	(==mj		    . 007744)	; &g2-MJ007744;
-	))
-      (==daikanwa	  . 13760)	; &g2-M-13760;
+     jiyun zhengzitong daikanwa shinjigen)
+    (->formed
+     ((=ucs@unicode	  . #x7684)	; &AJ1-03108;
+      (=adobe-japan1-0	  . 03108)	; &AJ1-03108;
+      (=daikanwa	  . 22692)	; &I-M-22692;
       )
-     ((ideographic-structure
-       ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
-	(=ucs		    . #x2FF0)	; ⿰
-	)
-       ((==ucs@unicode	    . #x65E5)	; &g2-MJ013151;
-	(==mj		    . 013151)	; &g2-MJ013151;
-	)
-       ((==ucs@iso	    . #x2F828)	; &g2-MJ007744;
-	(==ucs@ks	    . #x52FA)	; &g2-MJ007744;
-	(==mj		    . 007744)	; &g2-MJ007744;
-	))
-      (==shinjigen	  .  5201)	; &g2-SJG2-5201;
+     ((=ucs@iso		  . #x24FA0)	; &C4-5727;
+      (=cns11643-4	  . #x5727)	; &C4-5727; [55-07]
+      (=daikanwa	  . 22780)	; &I-M-22780;
+      ))
+    (->formed$_1*sources
+     jiyun)
+    (->formed$_2*sources
+     jiyun daikanwa)
+    (->formed*sources
+     jiyun daikanwa)
+    (->subsumptive
+     ((==daikanwa	  . 13760)	; &g2-M-13760;
+      )
+     ((==shinjigen	  .  5201)	; &g2-SJG2-5201;
       ))
     ))
 (define-char
@@ -1830,19 +1983,22 @@
       )
      ((=ucs		  . #x65E5)	; 日
       )
-     ((=ucs@unicode	  . #x52FA)	; &MJ007745;
-      (=mj		  . 007745)	; &MJ007745;
+     ((=ucs		  . #xFA77)	; 勺
       ))
     (=ucs@unicode	. #x65F3)	; &C2-243B;
     (=ucs@JP/hanazono	. nil)
     (=cns11643-2	. #x243B)	; &C2-243B; [04-27]
+    (=daijiten		. 04463)	; &I-DJT-04463;
     (=jef-china3	. #x51B9)	; &I-JC3-51B9;
     (->subsumptive
-     ((==ucs@unicode	  . #x65F3)	; &g2-UU+65F3;
+     ((==ucs@unicode	  . #x65F3)	; &g2-DJT-04463;
       (==ucs@JP/hanazono  . nil)
-      (==cns11643-2	  . #x243B)	; &g2-UU+65F3; [04-27]
-      (==jef-china3	  . #x51B9)	; &g2-UU+65F3;
+      (==cns11643-2	  . #x243B)	; &g2-DJT-04463; [04-27]
+      (==daijiten	  . 04463)	; &g2-DJT-04463;
+      (==jef-china3	  . #x51B9)	; &g2-DJT-04463;
       (->subsumptive
+       ((===daijiten	    . 04463)	; &R-DJT-04463;
+	)
        ((===cns11643-2	    . #x243B)	; &R-C2-243B; [04-27]
 	)
        ((===jef-china3	    . #x51B9)	; &R-JC3-51B9;
@@ -5953,6 +6109,55 @@
       ))
     ))
 (define-char
+  '((<-denotational@component
+     ((=>ucs@iwds-1	  . #x6B25)	; &A-IWDSU+6B25;
+      ))
+    (ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 4)
+    (total-strokes	 . 8)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x65E5)	; 日
+      )
+     ((=ucs		  . #x6B20)	; 欠
+      ))
+    (sound@ja/on	"kWaN")
+    (=ucs		. #x2B81E)	; 𫠞
+    ))
+(define-char
+  '((<-denotational
+     ((=ucs		  . #x2B81E)	; 𫠞
+      ))
+    (ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 4)
+    (total-strokes	 . 8)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x65E5)	; 日
+      )
+     ((=ucs@unicode	  . #x6B20)	; &AJ1-01853;
+      (=adobe-japan1-0	  . 01853)	; &AJ1-01853;
+      ))
+    (=ucs@JP/hanazono	. #x2B81E)	; &M-13825;
+    (=daikanwa		. 13825)	; &M-13825;
+    (->mistakable
+     ((=ucs@unicode	  . #x6B25)	; &C2-274A;
+      (=cns11643-2	  . #x274A)	; &C2-274A; [07-42]
+      (=daikanwa	  . 16017)	; &I-M-16017;
+      ))
+    (->mistakable*sources
+     daikanwa)
+    (->subsumptive
+     ((==daikanwa	  . 13825)	; &g2-M-13825;
+      )
+     ((==ucs@JP/hanazono  . #x2B81E)	; &g2-hanaJU+2B81E;
+      ))
+    ))
+(define-char
   '((ideographic-radical . 72)	; ⽇
     (ideographic-strokes . 4)
     (total-strokes	 . 8)
@@ -7562,8 +7767,34 @@
   '((ideographic-radical . 72)	; ⽇
     (ideographic-strokes . 5)
     (total-strokes	 . 9)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x65E5)	; 日
+      )
+     ((=ucs		  . #x4EE4)	; 令
+      ))
     (=ucs		. #x6624)	; 昤
-    (=adobe-japan1-2	. 08477)	; &I-AJ1-08477;
+    ))
+(define-char
+  '((<-denotational
+     ((=ucs		  . #x6624)	; 昤
+      ))
+    (ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 5)
+    (total-strokes	 . 9)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x65E5)	; 日
+      )
+     ((=ucs@unicode	  . #x4EE4)	; &AJ1-04009;
+      (=adobe-japan1-0	  . 04009)	; &AJ1-04009;
+      ))
+    (=ucs@unicode	. #x6624)	; &AJ1-08477;
+    (=adobe-japan1-2	. 08477)	; &AJ1-08477;
     (=jis-x0212		. #x4225)	; &I-JSP-4225; [34-05]
     (=cns11643-1	. #x5156)	; &I-C1-5156; [49-54]
     (=jis-x0213-1	. #x7532)	; &I-JX1-7532; [85-18]
@@ -8479,11 +8710,40 @@
     (=ucs		. #x2B783)	; 𫞃
     ))
 (define-char
-  '((ideographic-radical . 72)	; ⽇
+  '((<-denotational@usage
+     ((==>ucs@bucs	  . #x6631)	; &BUCS+6631;
+      ))
+    (ideographic-radical . 72)	; ⽇
     (ideographic-strokes . 5)
     (total-strokes	 . 9)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER ABOVE TO BELOW")
+      (=ucs		  . #x2FF1)	; ⿱
+      )
+     ((=>ucs@component	  . #x65E5)	; &A-compU+65E5;
+      (=>iwds-1		  .  0118)	; &A-compU+65E5;
+      )
+     ((=ucs		  . #x7ACB)	; 立
+      ))
     (=ucs		. #x6631)	; 昱
-    (=adobe-japan1-2	. 08366)	; &I-AJ1-08366;
+    ))
+(define-char
+  '((<-denotational
+     ((=ucs		  . #x6631)	; 昱
+      ))
+    (ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 5)
+    (total-strokes	 . 9)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER ABOVE TO BELOW")
+      (=ucs		  . #x2FF1)	; ⿱
+      )
+     ((=ucs		  . #x65E5)	; 日
+      )
+     ((=ucs		  . #x7ACB)	; 立
+      ))
+    (=ucs@unicode	. #x6631)	; &AJ1-08366;
+    (=adobe-japan1-2	. 08366)	; &AJ1-08366;
     (=gb2312		. #x6A45)	; &I-G0-6A45; [74-37]
     (=ks-x1001		. #x6970)	; &I-K0-6970; [73-80]
     (=jis-x0212		. #x422D)	; &I-JSP-422D; [34-13]
@@ -8491,6 +8751,7 @@
     (=jis-x0213-1	. #x7535)	; &I-JX1-7535; [85-21]
     (=big5		. #xAC52)	; &I-B-AC52;
     (=daikanwa		. 13862)	; &I-M-13862;
+    (=daijiten		. 04514)	; &I-DJT-04514;
     (=jef-china3	. #x51A3)	; &I-JC3-51A3;
     (->subsumptive
      ((=decomposition@cid
@@ -8506,9 +8767,12 @@
       (==cns11643-1	  . #x5155)	; &g2-AJ1-08366; [49-53]
       (==jis-x0213-1	  . #x7535)	; &g2-AJ1-08366; [85-21]
       (==daikanwa	  . 13862)	; &g2-AJ1-08366;
+      (==daijiten	  . 04514)	; &g2-AJ1-08366;
       (==jef-china3	  . #x51A3)	; &g2-AJ1-08366;
       (->subsumptive
        ((===daikanwa	    . 13862)	; &R-M-13862;
+	)
+       ((===daijiten	    . 04514)	; &R-DJT-04514;
 	)
        ((===jis-x0212	    . #x422D)	; &R-JX1-7535; [34-13]
 	(===jis-x0213-1	    . #x7535)	; &R-JX1-7535; [85-21]
@@ -11352,11 +11616,43 @@
     (=daikanwa		. 13923)	; &I-M-13923;
     ))
 (define-char
-  '((ideographic-radical . 72)	; ⽇
+  '((<-denotational@usage
+     ((==>ucs@bucs	  . #x66EC)	; &BUCS+66EC;
+      )
+     ((==>ucs@bucs	  . #x6652)	; &BUCS+6652;
+      ))
+    (ideographic-radical . 72)	; ⽇
     (ideographic-strokes . 6)
     (total-strokes	 . 10)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x65E5)	; 日
+      )
+     ((=ucs		  . #x897F)	; 西
+      ))
+    (sound@ja/on	"sai")
     (=ucs		. #x6652)	; 晒
-    (=adobe-japan1-0	. 02173)	; &I-AJ1-02173;
+    ))
+(define-char
+  '((<-denotational
+     ((=ucs		  . #x6652)	; 晒
+      ))
+    (ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 6)
+    (total-strokes	 . 10)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x65E5)	; 日
+      )
+     ((name		  . "CJK RADICAL WEST TWO")
+      (=ucs		  . #x2EC4)	; ⻄
+      ))
+    (=ucs@unicode	. #x6652)	; &AJ1-02173;
+    (=adobe-japan1-0	. 02173)	; &AJ1-02173;
     (=jis-x0208		. #x3B2F)	; &I-J90-3B2F; [27-15]
     (=gb2312		. #x4939)	; &I-G0-4939; [41-25]
     (=cns11643-1	. #x556F)	; &I-C1-556F; [53-79]
@@ -11366,7 +11662,21 @@
     (=gt-k		. 06442)	; &I-GT-K06442;
     (=gt-pj-1		. #x3B2F)	; &I-GT-17568; [27-15]
     (=daikanwa		. 13924)	; &I-M-13924;
-    (=shinjigen		.  3404)	; 晒
+    (=daijiten		. 14915)	; &I-DJT-14915;
+    (=shinjigen		.  3404)	; &AJ1-02173;
+    (<-same
+     ((=ucs@unicode	  . #x66EC)	; &AJ1-14612;
+      (=adobe-japan1-4	  . 14612)	; &AJ1-14612;
+      (=daikanwa	  . 14266)	; &I-M-14266;
+      ))
+    (<-same$_1*sources
+     zihui-bu daikanwa)
+    (<-same*sources
+     zihui-bu daikanwa)
+    (<-vulgar
+     ((=ucs@unicode	  . #x66EC)	; &AJ1-14612;
+      (=adobe-japan1-4	  . 14612)	; &AJ1-14612;
+      ))
     (->subsumptive
      ((=decomposition@cid
        ((=ucs		    . #x6652)	; 晒
@@ -11380,9 +11690,12 @@
       (==gt		  . 17568)	; &g2-AJ1-02173;
       (==gt-k		  . 06442)	; &g2-AJ1-02173;
       (==daikanwa	  . 13924)	; &g2-AJ1-02173;
+      (==daijiten	  . 14915)	; &g2-AJ1-02173;
       (==shinjigen	  .  3404)	; &g2-AJ1-02173;
       (->subsumptive
        ((===daikanwa	    . 13924)	; &R-M-13924;
+	)
+       ((===daijiten	    . 14915)	; &R-DJT-14915;
 	)
        ((===jis-x0208	    . #x3B2F)	; &R-J0-3B2F; [27-15]
 	(===jis-x0213-1	    . #x3B2F)	; &R-J0-3B2F; [27-15]
@@ -14503,19 +14816,75 @@
     (=cns11643-6	. #x3840)	; &C6-3840; [24-32]
     ))
 (define-char
-  '((=>ucs		. #x231DA)	; 𣇚
-    (ideographic-radical . 72)	; ⽇
+  '((ideographic-radical . 72)	; ⽇
     (ideographic-strokes . 7)
     (total-strokes	 . 11)
-    (=daikanwa		. 13969)	; &M-13969;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x65E5)	; 日
+      )
+     ((=>ucs-itaiji-010	  . #x590B)	; &A-U-i010+590B;
+      ))
+    (sound@ja/on	"syuN")
+    (=ucs		. #x231DA)	; 𣇚
     ))
 (define-char
-  '((morohashi-daikanwa	13969 0 0)
+  '((<-denotational
+     ((=ucs		  . #x231DA)	; 𣇚
+      ))
     (ideographic-radical . 72)	; ⽇
     (ideographic-strokes . 7)
     (total-strokes	 . 11)
-    (=ucs		. #x231DA)	; 𣇚
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x65E5)	; 日
+      )
+     ((=ucs-itaiji-010	  . #x590B)	; &U-i010+590B;
+      ))
+    (=ucs@iso		. #x231DA)	; &MJ037706;
+    (=mj		. 037706)	; &MJ037706;
     (=cns11643-6	. #x4052)	; &I-C6-4052; [32-50]
+    (=koseki		. 157200)	; &MJ037706;
+    (=daikanwa		. 13969)	; &I-M-13969;
+    (<-formed
+     ((=ucs@cns		  . #x6659)	; &C2-356E;
+      (=cns11643-2	  . #x356E)	; &C2-356E; [21-78]
+      (=daikanwa	  . 13939)	; &I-M-13939;
+      )
+     ((=ucs@unicode	  . #x6659)	; &AJ1-08480;
+      (=adobe-japan1-2	  . 08480)	; &AJ1-08480;
+      ))
+    (<-formed$_1*sources
+     koseki)
+    (<-formed$_2*sources
+     koseki@mj)
+    (<-formed*sources
+     koseki mj)
+    (<-same
+     ((=ucs@cns		  . #x6659)	; &C2-356E;
+      (=cns11643-2	  . #x356E)	; &C2-356E; [21-78]
+      (=daikanwa	  . 13939)	; &I-M-13939;
+      ))
+    (<-same*sources
+     longkanshoujian daikanwa)
+    (->subsumptive
+     ((==koseki		  . 157200)	; &g2-M-13969;
+      (==daikanwa	  . 13969)	; &g2-M-13969;
+      )
+     ((==mj		  . 037706)	; &g2-MJ037706;
+      )
+     ((==ucs@iso	  . #x231DA)	; &g2-IU-000231DA;
+      (==cns11643-6	  . #x4052)	; &g2-IU-000231DA; [32-50]
+      (->subsumptive
+       ((===cns11643-6	    . #x4052)	; &R-C6-4052; [32-50]
+	)
+       ((===ucs@iso	    . #x231DA)	; &R-U-000231DA;
+	))
+      ))
     ))
 (define-char
   '((ideographic-radical . 72)	; ⽇
@@ -14835,6 +15204,38 @@
     (ideographic-strokes . 7)
     (total-strokes	 . 11)
     (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER ABOVE TO BELOW")
+      (=ucs		  . #x2FF1)	; ⿱
+      )
+     ((=>ucs@component	  . #x65E5)	; &A-compU+65E5;
+      (=>iwds-1		  .  0118)	; &A-compU+65E5;
+      )
+     ((=>big5-cdp-itaiji-002 . #x89EE)	; &A-CDP-i002-89EE;
+      ))
+    (=ucs		. #x231CE)	; 𣇎
+    ))
+(define-char
+  '((<-denotational
+     ((=ucs		  . #x231CE)	; 𣇎
+      ))
+    (ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 7)
+    (total-strokes	 . 11)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER ABOVE TO BELOW")
+      (=ucs		  . #x2FF1)	; ⿱
+      )
+     ((=ucs		  . #x65E5)	; 日
+      )
+     ((=big5-cdp-itaiji-002 . #x89EE)	; &CDP-i002-89EE;
+      ))
+    (=ucs@iso		. #x231CE)	; &U-000231CE;
+    ))
+(define-char
+  '((ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 7)
+    (total-strokes	 . 11)
+    (ideographic-structure
      ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
       (=ucs		  . #x2FF0)	; ⿰
       )
@@ -14846,6 +15247,38 @@
     (->subsumptive
      ((==ucs@iso	  . #x231CF)	; &g2-IU-000231CF;
       ))
+    ))
+(define-char
+  '((ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 7)
+    (total-strokes	 . 11)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER ABOVE TO BELOW")
+      (=ucs		  . #x2FF1)	; ⿱
+      )
+     ((=ucs		  . #x65E7)	; 旧
+      )
+     ((=>ucs-itaiji-003	  . #x200A1)	; &A-U-i003+200A1;
+      ))
+    (=ucs		. #x231D1)	; 𣇑
+    ))
+(define-char
+  '((<-denotational
+     ((=ucs		  . #x231D1)	; 𣇑
+      ))
+    (ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 7)
+    (total-strokes	 . 11)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER ABOVE TO BELOW")
+      (=ucs		  . #x2FF1)	; ⿱
+      )
+     ((=ucs@unicode	  . #x65E7)	; &AJ1-01670;
+      (=adobe-japan1-0	  . 01670)	; &AJ1-01670;
+      )
+     ((=ucs-itaiji-003	  . #x200A1)	; &U-i003+200A1;
+      ))
+    (=ucs@iso		. #x231D1)	; &U-000231D1;
     ))
 (define-char
   '((ideographic-radical . 72)	; ⽇
@@ -20706,6 +21139,38 @@
     ))
 (define-char
   '((ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 9)
+    (total-strokes	 . 13)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER ABOVE TO BELOW")
+      (=ucs		  . #x2FF1)	; ⿱
+      )
+     ((=>ucs@component	  . #x65E5)	; &A-compU+65E5;
+      (=>iwds-1		  .  0118)	; &A-compU+65E5;
+      )
+     ((=>big5-cdp-itaiji-003 . #x8BF8)	; &A-CDP-i003-8BF8;
+      ))
+    (=ucs		. #x2D9AE)	; 𭦮
+    ))
+(define-char
+  '((<-denotational
+     ((=ucs		  . #x2D9AE)	; 𭦮
+      ))
+    (ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 9)
+    (total-strokes	 . 13)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER ABOVE TO BELOW")
+      (=ucs		  . #x2FF1)	; ⿱
+      )
+     ((=ucs		  . #x65E5)	; 日
+      )
+     ((=big5-cdp-itaiji-003 . #x8BF8)	; &CDP-i003-8BF8;
+      ))
+    (=ucs@JP/hanazono	. #x2D9AE)	; &hanaJU+2D9AE;
+    ))
+(define-char
+  '((ideographic-radical . 72)	; ⽇
     (ideographic-structure
      ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
       (=ucs		  . #x2FF0)	; ⿰
@@ -20861,7 +21326,10 @@
       )
      ((=ucs		  . #x65E5)	; 日
       )
-     ((=ucs		  . #x26936)	; 𦤶
+     ((=ucs@iso		  . #x26936)	; &C1-5333;
+      (=ucs@cns		  . #x81F4)	; &C1-5333;
+      (=cns11643-1	  . #x5333)	; &C1-5333; [51-19]
+      (=daikanwa	  . 30146)	; &I-M-30146;
       ))
     (=cbeta		. 04039)	; &CB04039;
     (->subsumptive
@@ -22535,6 +23003,39 @@
       (=mj		  . 017681)	; &MJ017681;
       ))
     (=ucs@JP/hanazono	. #x3059D)	; &hanaJU+3059D;
+    ))
+(define-char
+  '((ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 10)
+    (total-strokes	 . 14)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x5190)	; 冐
+      )
+     ((=ucs		  . #x591A)	; 多
+      ))
+    (=ucs		. #x32930)	; 𲤰
+    ))
+(define-char
+  '((<-denotational
+     ((=ucs		  . #x32930)	; 𲤰
+      ))
+    (ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 10)
+    (total-strokes	 . 14)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs@cns		  . #x5190)	; &C3-2755;
+      (=cns11643-3	  . #x2755)	; &C3-2755; [07-53]
+      )
+     ((=ucs@unicode	  . #x591A)	; &AJ1-02847;
+      (=adobe-japan1-0	  . 02847)	; &AJ1-02847;
+      ))
+    (=ucs@JP/hanazono	. #x32930)	; &hanaJU+32930;
     ))
 (define-char
   '((ideographic-radical . 72)	; ⽇
@@ -26921,6 +27422,39 @@
     ))
 (define-char
   '((ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 12)
+    (total-strokes	 . 16)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER ABOVE TO BELOW")
+      (=ucs		  . #x2FF1)	; ⿱
+      )
+     ((=ucs		  . #x7121)	; 無
+      )
+     ((=>ucs@component	  . #x65E5)	; &A-compU+65E5;
+      (=>iwds-1		  .  0118)	; &A-compU+65E5;
+      ))
+    (=ucs		. #x318AC)	; 𱢬
+    ))
+(define-char
+  '((<-denotational
+     ((=ucs		  . #x318AC)	; 𱢬
+      ))
+    (ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 12)
+    (total-strokes	 . 16)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER ABOVE TO BELOW")
+      (=ucs		  . #x2FF1)	; ⿱
+      )
+     ((=ucs@unicode	  . #x7121)	; &AJ1-03777;
+      (=adobe-japan1-0	  . 03777)	; &AJ1-03777;
+      )
+     ((=ucs		  . #x65E5)	; 日
+      ))
+    (=ucs@JP/hanazono	. #x318AC)	; &hanaJU+318AC;
+    ))
+(define-char
+  '((ideographic-radical . 72)	; ⽇
     (ideographic-structure
      ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER ABOVE TO BELOW")
       (=ucs		  . #x2FF1)	; ⿱
@@ -26971,7 +27505,7 @@
 	)
        ((=ucs		    . #x51FA)	; 出
 	)
-       ((=gt-k		    . 00264)	; &GT-K00264;
+       ((=ucs		    . #x2CEA2)	; 𬺢
 	))
       )
      ((=ucs		  . #x38FA)	; 㣺
@@ -27093,7 +27627,7 @@
     ))
 (define-char
   '((<-denotational@usage
-     ((==>daijiten	  . 09633)	; &BUCS+820A;
+     ((==>ucs@bucs	  . #x820A)	; &BUCS+820A;
       ))
     (ideographic-radical . 72)	; ⽇
     (ideographic-strokes . 12)
@@ -28876,6 +29410,37 @@
      ((==ucs@unicode	  . #x3B27)	; &g2-UU+3B27;
       (==ucs@JP/hanazono  . nil)
       ))
+    ))
+(define-char
+  '((ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 14)
+    (total-strokes	 . 18)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x65E5)	; 日
+      )
+     ((=ucs		  . #x2B387)	; 𫎇
+      ))
+    (=ucs		. #x232E1)	; 𣋡
+    ))
+(define-char
+  '((<-denotational
+     ((=ucs		  . #x232E1)	; 𣋡
+      ))
+    (ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 14)
+    (total-strokes	 . 18)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x65E5)	; 日
+      )
+     ((=ucs@JP/hanazono	  . #x2B387)	; &hanaJU+2B387;
+      ))
+    (=ucs@iso		. #x232E1)	; &U-000232E1;
     ))
 (define-char
   '((ideographic-radical . 72)	; ⽇
@@ -30676,7 +31241,10 @@
       ))
     ))
 (define-char
-  '((ideographic-radical . 72)	; ⽇
+  '((<-denotational@usage
+     ((==>ucs@bucs	  . #x66EC)	; &BUCS+66EC;
+      ))
+    (ideographic-radical . 72)	; ⽇
     (ideographic-structure
      ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
       (=ucs		  . #x2FF0)	; ⿰
@@ -30685,6 +31253,8 @@
       )
      ((=ucs		  . #x9E97)	; 麗
       ))
+    (sound@ja/on/go	"si" "sya" "sya" "ti")
+    (sound@ja/on/kan	"si" "sai" "sa" "ti")
     (=ucs		. #x66EC)	; 曬
     ))
 (define-char
@@ -30711,7 +31281,17 @@
     (=gb12345		. #x4939)	; &AJ1-14612; [41-25]
     (=big5		. #xC5CE)	; &I-B-C5CE;
     (=daikanwa		. 14266)	; &I-M-14266;
+    (=daijiten		. 04646)	; &I-DJT-04646;
     (=jef-china3	. #x51FA)	; &I-JC3-51FA;
+    (->vulgar
+     ((=ucs@unicode	  . #x6652)	; &AJ1-02173;
+      (=adobe-japan1-0	  . 02173)	; &AJ1-02173;
+      (=daikanwa	  . 13924)	; &I-M-13924;
+      ))
+    (->vulgar$_1*sources
+     zhengzitong daikanwa)
+    (->vulgar*sources
+     zhengzitong daikanwa)
     (->subsumptive
      ((=decomposition@cid
        ((=ucs		    . #x66EC)	; 曬
@@ -30723,9 +31303,12 @@
       (==jis-x0212	  . #x426B)	; &g2-AJ1-14612; [34-75]
       (==jis-x0213-2	  . #x2E35)	; &g2-AJ1-14612; [14-21]
       (==daikanwa	  . 14266)	; &g2-AJ1-14612;
+      (==daijiten	  . 04646)	; &g2-AJ1-14612;
       (==jef-china3	  . #x51FA)	; &g2-AJ1-14612;
       (->subsumptive
        ((===daikanwa	    . 14266)	; &R-M-14266;
+	)
+       ((===daijiten	    . 04646)	; &R-DJT-04646;
 	)
        ((===jis-x0212	    . #x426B)	; &R-JX2-2E35; [34-75]
 	(===jis-x0213-2	    . #x2E35)	; &R-JX2-2E35; [14-21]
@@ -31065,6 +31648,37 @@
     ))
 (define-char
   '((ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 20)
+    (total-strokes	 . 24)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x65E5)	; 日
+      )
+     ((=>ucs-itaiji-005	  . #x89BA)	; &A-U-i005+89BA;
+      ))
+    (=ucs		. #x2AC54)	; 𪱔
+    ))
+(define-char
+  '((<-denotational
+     ((=ucs		  . #x2AC54)	; 𪱔
+      ))
+    (ideographic-radical . 72)	; ⽇
+    (ideographic-strokes . 20)
+    (total-strokes	 . 24)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x65E5)	; 日
+      )
+     ((=ucs-itaiji-005	  . #x89BA)	; &U-i005+89BA;
+      ))
+    (=ucs@JP/hanazono	. #x2AC54)	; &hanaJU+2AC54;
+    ))
+(define-char
+  '((ideographic-radical . 72)	; ⽇
     (ideographic-strokes . 21)
     (total-strokes	 . 25)
     (ideographic-structure
@@ -31292,6 +31906,11 @@
     ))
 (define-char
   '((ideographic-radical . 72)	; ⽇
+    (==>ucs@bucs	. #x65E6)	; &BUCS+65E6;
+    (==>daijiten	. 04447)	; &BUCS+65E6;
+    ))
+(define-char
+  '((ideographic-radical . 72)	; ⽇
     (==>ucs@bucs	. #x660F)	; &BUCS+660F;
     (==>daijiten	. 04486)	; &BUCS+660F;
     ))
@@ -31304,6 +31923,10 @@
   '((ideographic-radical . 72)	; ⽇
     (==>ucs@bucs	. #x65F0)	; &BUCS+65F0;
     (==>daijiten	. 04459)	; &BUCS+65F0;
+    ))
+(define-char
+  '((ideographic-radical . 72)	; ⽇
+    (==>daijiten	. 04463)	; &A2-DJT-04463;
     ))
 (define-char
   '((ideographic-radical . 72)	; ⽇
@@ -31387,12 +32010,27 @@
     ))
 (define-char
   '((ideographic-radical . 72)	; ⽇
+    (==>ucs@bucs	. #x6631)	; &BUCS+6631;
+    (==>daijiten	. 04514)	; &BUCS+6631;
+    ))
+(define-char
+  '((ideographic-radical . 72)	; ⽇
     (==>ucs@bucs	. #x6641)	; &BUCS+6641;
     ))
 (define-char
   '((ideographic-radical . 72)	; ⽇
     (==>ucs@bucs	. #x664F)	; &BUCS+664F;
     (==>daijiten	. 04533)	; &BUCS+664F;
+    ))
+(define-char
+  '((ideographic-radical . 72)	; ⽇
+    (==>ucs@bucs	. #x66EC)	; &BUCS+66EC;
+    (==>daijiten	. 04646)	; &BUCS+66EC;
+    ))
+(define-char
+  '((ideographic-radical . 72)	; ⽇
+    (==>ucs@bucs	. #x6652)	; &BUCS+6652;
+    (==>daijiten	. 14915)	; &BUCS+6652;
     ))
 (define-char
   '((ideographic-radical . 72)	; ⽇
