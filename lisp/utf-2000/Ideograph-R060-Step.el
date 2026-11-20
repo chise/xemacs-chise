@@ -1401,6 +1401,11 @@
       ))
     (sound@ja/on	"heN")
     (=ucs		. #x224C9)	; 𢓉
+    (<-formed
+     ((=ucs		  . #x8FD4)	; 返
+      ))
+    (<-formed$_1*sources
+     shuowen)
     ))
 (define-char
   '((<-denotational
