@@ -193,7 +193,7 @@
       )
      ((=ucs		  . #x3D5A3)	; 𽖣
       )
-     ((=shuowen-jiguge	  . 06711)	; &SW-JIGUGE-06711;
+     ((=ucs		  . #x3D664)	; 𽙤
       ))
     (=ucs		. #x3D5AB)	; 𽖫
     (=shuowen-jiguge	. 05810)	; 𽖫
