@@ -1,7 +1,8 @@
 ;; -*- coding: utf-8-mcs-er -*-
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04412)	; &SW-JIGUGE-04412;
+    (=ucs		. #x3D453)	; 𽑓
+    (=shuowen-jiguge	. 04412)	; 𽑓
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27E86)	; 𧺆
       )
@@ -19,7 +20,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04500)	; &SW-JIGUGE-04500;
+    (=ucs		. #x3D454)	; 𽑔
+    (=shuowen-jiguge	. 04500)	; 𽑔
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8DA8)	; 趨
       ))
@@ -33,7 +35,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04501)	; &SW-JIGUGE-04501;
+    (=ucs		. #x3D455)	; 𽑕
+    (=shuowen-jiguge	. 04501)	; 𽑕
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D74)	; 赴
       ))
@@ -47,7 +50,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04502)	; &SW-JIGUGE-04502;
+    (=ucs		. #x3D456)	; 𽑖
+    (=shuowen-jiguge	. 04502)	; 𽑖
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8DA3)	; 趣
       ))
@@ -61,7 +65,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04503)	; &SW-JIGUGE-04503;
+    (=ucs		. #x3D457)	; 𽑗
+    (=shuowen-jiguge	. 04503)	; 𽑗
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D85)	; 超
       ))
@@ -75,7 +80,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04504)	; &SW-JIGUGE-04504;
+    (=ucs		. #x3D458)	; 𽑘
+    (=shuowen-jiguge	. 04504)	; 𽑘
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8DAB)	; 趫
       ))
@@ -89,7 +95,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04505)	; &SW-JIGUGE-04505;
+    (=ucs		. #x3D459)	; 𽑙
+    (=shuowen-jiguge	. 04505)	; 𽑙
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D73)	; 赳
       ))
@@ -103,7 +110,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04506)	; &SW-JIGUGE-04506;
+    (=ucs		. #x3D45A)	; 𽑚
+    (=shuowen-jiguge	. 04506)	; 𽑚
     (<-Small-Seal@shuowen
      ((=ucs		  . #x479A)	; 䞚
       ))
@@ -117,7 +125,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04507)	; &SW-JIGUGE-04507;
+    (=ucs		. #x3D45B)	; 𽑛
+    (=shuowen-jiguge	. 04507)	; 𽑛
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8DAE)	; 趮
       ))
@@ -131,7 +140,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04508)	; &SW-JIGUGE-04508;
+    (=ucs		. #x3D45C)	; 𽑜
+    (=shuowen-jiguge	. 04508)	; 𽑜
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8DAF)	; 趯
       ))
@@ -145,7 +155,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04509)	; &SW-JIGUGE-04509;
+    (=ucs		. #x3D45D)	; 𽑝
+    (=shuowen-jiguge	. 04509)	; 𽑝
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27F78)	; 𧽸
       ))
@@ -159,7 +170,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04510)	; &SW-JIGUGE-04510;
+    (=ucs		. #x3D45E)	; 𽑞
+    (=shuowen-jiguge	. 04510)	; 𽑞
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D8A)	; 越
       ))
@@ -173,7 +185,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04511)	; &SW-JIGUGE-04511;
+    (=ucs		. #x3D45F)	; 𽑟
+    (=shuowen-jiguge	. 04511)	; 𽑟
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D81)	; 趁
       ))
@@ -187,7 +200,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04512)	; &SW-JIGUGE-04512;
+    (=ucs		. #x3D460)	; 𽑠
+    (=shuowen-jiguge	. 04512)	; 𽑠
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27F8D)	; 𧾍
       ))
@@ -201,8 +215,11 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04513)	; &SW-JIGUGE-04513;
+    (=ucs		. #x3D461)	; 𽑡
+    (=shuowen-jiguge	. 04513)	; 𽑡
     (<-Small-Seal@shuowen
+     ((=ucs		  . #x27F80)	; 𧾀
+      )
      ((=ucs		  . #x8D9E)	; 趞
       ))
     (->subsumptive
@@ -215,7 +232,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04514)	; &SW-JIGUGE-04514;
+    (=ucs		. #x3D462)	; 𽑢
+    (=shuowen-jiguge	. 04514)	; 𽑢
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8DAC)	; 趬
       ))
@@ -229,7 +247,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04515)	; &SW-JIGUGE-04515;
+    (=ucs		. #x3D463)	; 𽑣
+    (=shuowen-jiguge	. 04515)	; 𽑣
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27F0F)	; 𧼏
       ))
@@ -243,7 +262,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04516)	; &SW-JIGUGE-04516;
+    (=ucs		. #x3D464)	; 𽑤
+    (=shuowen-jiguge	. 04516)	; 𽑤
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D80)	; 趀
       ))
@@ -257,7 +277,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04517)	; &SW-JIGUGE-04517;
+    (=ucs		. #x3D465)	; 𽑥
+    (=shuowen-jiguge	. 04517)	; 𽑥
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27FB4)	; 𧾴
       )
@@ -273,7 +294,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04518)	; &SW-JIGUGE-04518;
+    (=ucs		. #x3D466)	; 𽑦
+    (=shuowen-jiguge	. 04518)	; 𽑦
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27F12)	; 𧼒
       ))
@@ -287,7 +309,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04519)	; &SW-JIGUGE-04519;
+    (=ucs		. #x3D467)	; 𽑧
+    (=shuowen-jiguge	. 04519)	; 𽑧
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8DA5)	; 趥
       ))
@@ -301,7 +324,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04520)	; &SW-JIGUGE-04520;
+    (=ucs		. #x3D468)	; 𽑨
+    (=shuowen-jiguge	. 04520)	; 𽑨
     (<-Small-Seal@shuowen
      ((=ucs		  . #x47C9)	; 䟉
       ))
@@ -315,7 +339,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04521)	; &SW-JIGUGE-04521;
+    (=ucs		. #x3D469)	; 𽑩
+    (=shuowen-jiguge	. 04521)	; 𽑩
     (<-Small-Seal@shuowen
      ((=ucs		  . #x47AA)	; 䞪
       ))
@@ -329,11 +354,25 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04522)	; &SW-JIGUGE-04522;
+    (=>shuowen-jiguge	. 04522)	; &A-SW-JIGUGE-04522;
+    ))
+(define-char
+  '((<-denotational
+     ((=>shuowen-jiguge	  . 04522)	; &A-SW-JIGUGE-04522;
+      ))
+    (shuowen-radical	. 26)	; 走
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 13115)	; &SW-JIGUGE-13115;
+      ))
+    (=ucs		. #x3D46A)	; 𽑪
+    (=shuowen-jiguge	. 04522)	; 𽑪
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27F9D)	; 𧾝
-      )
-     ((=ucs		  . #x27FA9)	; 𧾩
       ))
     (->subsumptive
      ((===shuowen-jiguge-A30 . 04522)	; &SW-JIGUGE30-04522;
@@ -344,8 +383,27 @@
       ))
     ))
 (define-char
+  '((<-denotational
+     ((=>shuowen-jiguge	  . 04522)	; &A-SW-JIGUGE-04522;
+      ))
+    (shuowen-radical	. 26)	; 走
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=ucs		  . #x3D08A)	; 𽂊
+      ))
+    (=ucs		. #x3D46B)	; 𽑫
+    (<-Small-Seal@shuowen
+     ((=ucs		  . #x27FA9)	; 𧾩
+      ))
+    ))
+(define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04523)	; &SW-JIGUGE-04523;
+    (=ucs		. #x3D46C)	; 𽑬
+    (=shuowen-jiguge	. 04523)	; 𽑬
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27FAF)	; 𧾯
       ))
@@ -359,7 +417,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04524)	; &SW-JIGUGE-04524;
+    (=ucs		. #x3D46D)	; 𽑭
+    (=shuowen-jiguge	. 04524)	; 𽑭
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27F10)	; 𧼐
       ))
@@ -373,7 +432,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04525)	; &SW-JIGUGE-04525;
+    (=ucs		. #x3D46E)	; 𽑮
+    (=shuowen-jiguge	. 04525)	; 𽑮
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D96)	; 趖
       ))
@@ -387,7 +447,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04526)	; &SW-JIGUGE-04526;
+    (=ucs		. #x3D46F)	; 𽑯
+    (=shuowen-jiguge	. 04526)	; 𽑯
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27FA8)	; 𧾨
       ))
@@ -401,8 +462,19 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04527)	; &SW-JIGUGE-04527;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 11307)	; &SW-JIGUGE-11307;
+      ))
+    (=ucs		. #x3D470)	; 𽑰
+    (=shuowen-jiguge	. 04527)	; 𽑰
     (<-Small-Seal@shuowen
+     ((=ucs		  . #x27FAB)	; 𧾫
+      )
      ((=ucs		  . #x47CD)	; 䟍
       ))
     (->subsumptive
@@ -415,7 +487,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04528)	; &SW-JIGUGE-04528;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 35411)	; &SW-JIGUGE-35411;
+      ))
+    (=ucs		. #x3D471)	; 𽑱
+    (=shuowen-jiguge	. 04528)	; 𽑱
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27F9E)	; 𧾞
       )
@@ -433,7 +514,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04529)	; &SW-JIGUGE-04529;
+    (=ucs		. #x3D472)	; 𽑲
+    (=shuowen-jiguge	. 04529)	; 𽑲
     (<-Small-Seal@shuowen
      ((=ucs		  . #x47A5)	; 䞥
       ))
@@ -447,7 +529,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04530)	; &SW-JIGUGE-04530;
+    (=ucs		. #x3D473)	; 𽑳
+    (=shuowen-jiguge	. 04530)	; 𽑳
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27F4B)	; 𧽋
       ))
@@ -461,7 +544,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04700)	; &SW-JIGUGE-04700;
+    (=ucs		. #x3D474)	; 𽑴
+    (=shuowen-jiguge	. 04700)	; 𽑴
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27FB1)	; 𧾱
       ))
@@ -475,7 +559,30 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04701)	; &SW-JIGUGE-04701;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER SURROUND FROM ABOVE")
+      (=ucs		  . #x2FF5)	; ⿵
+      )
+     ((ideographic-structure
+       ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER FULL SURROUND")
+	(=ucs		    . #x2FF4)	; ⿴
+	)
+       ((ideographic-structure
+	 ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER ABOVE TO BELOW")
+	  (=ucs		      . #x2FF1)	; ⿱
+	  )
+	 ((=shuowen-jiguge    . 24601)	; &SW-JIGUGE-24601;
+	  )
+	 ((=ucs		      . #x3D31C)	; 𽌜
+	  ))
+	)
+       ((=shuowen-jiguge    . 26405)	; &SW-JIGUGE-26405;
+	))
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      ))
+    (=ucs		. #x3D475)	; 𽑵
+    (=shuowen-jiguge	. 04701)	; 𽑵
     (<-Small-Seal@shuowen
      ((=ucs		  . #x47BF)	; 䞿
       ))
@@ -489,7 +596,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04702)	; &SW-JIGUGE-04702;
+    (=ucs		. #x3D476)	; 𽑶
+    (=shuowen-jiguge	. 04702)	; 𽑶
     (<-Small-Seal@shuowen
      ((=ucs		  . #x4797)	; 䞗
       ))
@@ -503,7 +611,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04703)	; &SW-JIGUGE-04703;
+    (=ucs		. #x3D477)	; 𽑷
+    (=shuowen-jiguge	. 04703)	; 𽑷
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27EBC)	; 𧺼
       ))
@@ -517,7 +626,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04704)	; &SW-JIGUGE-04704;
+    (=ucs		. #x3D478)	; 𽑸
+    (=shuowen-jiguge	. 04704)	; 𽑸
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D79)	; 赹
       ))
@@ -531,7 +641,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04705)	; &SW-JIGUGE-04705;
+    (=ucs		. #x3D479)	; 𽑹
+    (=shuowen-jiguge	. 04705)	; 𽑹
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27F9A)	; 𧾚
       ))
@@ -545,7 +656,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04706)	; &SW-JIGUGE-04706;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 51602)	; &SW-JIGUGE-51602;
+      ))
+    (=ucs		. #x3D47A)	; 𽑺
+    (=shuowen-jiguge	. 04706)	; 𽑺
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D77)	; 起
       ))
@@ -559,7 +679,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04707)	; &SW-JIGUGE-04707;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER SURROUND FROM LOWER LEFT")
+      (=ucs		  . #x2FFA)	; ⿺
+      )
+     ((=ucs		  . #x3D4CD)	; 𽓍
+      )
+     ((=shuowen-jiguge	  . 51602)	; &SW-JIGUGE-51602;
+      ))
+    (=ucs		. #x3D47B)	; 𽑻
+    (=shuowen-jiguge	. 04707)	; 𽑻
     (<-Small-Seal@shuowen
      ((=ucs		  . #x28454)	; 𨑔
       )
@@ -568,7 +697,7 @@
      ((=ucs		  . #x28453)	; 𨑓
       ))
     (<-ancient@shuowen
-     ((=shuowen-jiguge	  . 04706)	; &SW-JIGUGE-04706;
+     ((=ucs		  . #x3D47A)	; 𽑺
       )
      ((=ucs		  . #x8D77)	; 起
       ))
@@ -582,7 +711,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04708)	; &SW-JIGUGE-04708;
+    (=ucs		. #x3D47C)	; 𽑼
+    (=shuowen-jiguge	. 04708)	; 𽑼
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27EF2)	; 𧻲
       ))
@@ -596,7 +726,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04709)	; &SW-JIGUGE-04709;
+    (=ucs		. #x3D47D)	; 𽑽
+    (=shuowen-jiguge	. 04709)	; 𽑽
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27F52)	; 𧽒
       ))
@@ -610,7 +741,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04710)	; &SW-JIGUGE-04710;
+    (=ucs		. #x3D47E)	; 𽑾
+    (=shuowen-jiguge	. 04710)	; 𽑾
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D9B)	; 趛
       ))
@@ -624,7 +756,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04711)	; &SW-JIGUGE-04711;
+    (=ucs		. #x3D47F)	; 𽑿
+    (=shuowen-jiguge	. 04711)	; 𽑿
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D8C)	; 趌
       ))
@@ -638,7 +771,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04712)	; &SW-JIGUGE-04712;
+    (=ucs		. #x3D480)	; 𽒀
+    (=shuowen-jiguge	. 04712)	; 𽒀
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27F28)	; 𧼨
       ))
@@ -652,7 +786,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04713)	; &SW-JIGUGE-04713;
+    (=ucs		. #x3D481)	; 𽒁
+    (=shuowen-jiguge	. 04713)	; 𽒁
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27F8E)	; 𧾎
       ))
@@ -666,8 +801,19 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04714)	; &SW-JIGUGE-04714;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=ucs		  . #x3D110)	; 𽄐
+      ))
+    (=ucs		. #x3D482)	; 𽒂
+    (=shuowen-jiguge	. 04714)	; 𽒂
     (<-Small-Seal@shuowen
+     ((=ucs		  . #x27E9E)	; 𧺞
+      )
      ((=ucs		  . #x4798)	; 䞘
       ))
     (->subsumptive
@@ -680,7 +826,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04715)	; &SW-JIGUGE-04715;
+    (=ucs		. #x3D483)	; 𽒃
+    (=shuowen-jiguge	. 04715)	; 𽒃
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27FB0)	; 𧾰
       ))
@@ -694,7 +841,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04716)	; &SW-JIGUGE-04716;
+    (=ucs		. #x3D484)	; 𽒄
+    (=shuowen-jiguge	. 04716)	; 𽒄
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D7D)	; 赽
       ))
@@ -708,7 +856,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04717)	; &SW-JIGUGE-04717;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 08213)	; &SW-JIGUGE-08213;
+      ))
+    (=ucs		. #x3D485)	; 𽒅
+    (=shuowen-jiguge	. 04717)	; 𽒅
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8DA9)	; 趩
       ))
@@ -722,7 +879,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04718)	; &SW-JIGUGE-04718;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 43904)	; &SW-JIGUGE-43904;
+      ))
+    (=ucs		. #x3D486)	; 𽒆
+    (=shuowen-jiguge	. 04718)	; 𽒆
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D86)	; 趆
       ))
@@ -736,8 +902,19 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04719)	; &SW-JIGUGE-04719;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 23201)	; &SW-JIGUGE-23201;
+      ))
+    (=ucs		. #x3D487)	; 𽒇
+    (=shuowen-jiguge	. 04719)	; 𽒇
     (<-Small-Seal@shuowen
+     ((=ucs		  . #x27EEC)	; 𧻬
+      )
      ((=ucs		  . #x8D8D)	; 趍
       ))
     (->subsumptive
@@ -750,7 +927,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04720)	; &SW-JIGUGE-04720;
+    (=ucs		. #x3D488)	; 𽒈
+    (=shuowen-jiguge	. 04720)	; 𽒈
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D99)	; 趙
       ))
@@ -764,7 +942,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04721)	; &SW-JIGUGE-04721;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 49607)	; &SW-JIGUGE-49607;
+      ))
+    (=ucs		. #x3D489)	; 𽒉
+    (=shuowen-jiguge	. 04721)	; 𽒉
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D7E)	; 赾
       ))
@@ -778,7 +965,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04722)	; &SW-JIGUGE-04722;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 10800)	; &SW-JIGUGE-10800;
+      ))
+    (=ucs		. #x3D48A)	; 𽒊
+    (=shuowen-jiguge	. 04722)	; 𽒊
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27FA3)	; 𧾣
       ))
@@ -792,7 +988,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04723)	; &SW-JIGUGE-04723;
+    (=ucs		. #x3D48B)	; 𽒋
+    (=shuowen-jiguge	. 04723)	; 𽒋
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8DA0)	; 趠
       ))
@@ -806,7 +1003,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04724)	; &SW-JIGUGE-04724;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=ucs		  . #x3D64D)	; 𽙍
+      ))
+    (=ucs		. #x3D48C)	; 𽒌
+    (=shuowen-jiguge	. 04724)	; 𽒌
     (<-Small-Seal@shuowen
      ((=ucs		  . #x47D1)	; 䟑
       ))
@@ -820,7 +1026,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04725)	; &SW-JIGUGE-04725;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 12106)	; &SW-JIGUGE-12106;
+      ))
+    (=ucs		. #x3D48D)	; 𽒍
+    (=shuowen-jiguge	. 04725)	; 𽒍
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27FB5)	; 𧾵
       ))
@@ -834,7 +1049,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04726)	; &SW-JIGUGE-04726;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 35419)	; &SW-JIGUGE-35419;
+      ))
+    (=ucs		. #x3D48E)	; 𽒎
+    (=shuowen-jiguge	. 04726)	; 𽒎
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27F2A)	; 𧼪
       ))
@@ -848,7 +1072,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04727)	; &SW-JIGUGE-04727;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 12910)	; &SW-JIGUGE-12910;
+      ))
+    (=ucs		. #x3D48F)	; 𽒏
+    (=shuowen-jiguge	. 04727)	; 𽒏
     (<-Small-Seal@shuowen
      ((=ucs		  . #x47C7)	; 䟇
       ))
@@ -862,7 +1095,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04728)	; &SW-JIGUGE-04728;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 31414)	; &SW-JIGUGE-31414;
+      ))
+    (=ucs		. #x3D490)	; 𽒐
+    (=shuowen-jiguge	. 04728)	; 𽒐
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27F17)	; 𧼗
       ))
@@ -876,7 +1118,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04729)	; &SW-JIGUGE-04729;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 06808)	; &SW-JIGUGE-06808;
+      ))
+    (=ucs		. #x3D491)	; 𽒑
+    (=shuowen-jiguge	. 04729)	; 𽒑
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27F7B)	; 𧽻
       ))
@@ -890,7 +1141,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04730)	; &SW-JIGUGE-04730;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 09016)	; &SW-JIGUGE-09016;
+      ))
+    (=ucs		. #x3D492)	; 𽒒
+    (=shuowen-jiguge	. 04730)	; 𽒒
     (<-Small-Seal@shuowen
      ((=ucs		  . #x47C2)	; 䟂
       ))
@@ -904,7 +1164,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04731)	; &SW-JIGUGE-04731;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 20205)	; &SW-JIGUGE-20205;
+      ))
+    (=ucs		. #x3D493)	; 𽒓
+    (=shuowen-jiguge	. 04731)	; 𽒓
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D89)	; 趉
       ))
@@ -918,7 +1187,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04732)	; &SW-JIGUGE-04732;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 30808)	; &SW-JIGUGE-30808;
+      ))
+    (=ucs		. #x3D494)	; 𽒔
+    (=shuowen-jiguge	. 04732)	; 𽒔
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D9C)	; 趜
       ))
@@ -932,7 +1210,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04800)	; &SW-JIGUGE-04800;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 29512)	; &SW-JIGUGE-29512;
+      ))
+    (=ucs		. #x3D495)	; 𽒕
+    (=shuowen-jiguge	. 04800)	; 𽒕
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D91)	; 趑
       ))
@@ -946,7 +1233,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04801)	; &SW-JIGUGE-04801;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 49604)	; &SW-JIGUGE-49604;
+      ))
+    (=ucs		. #x3D496)	; 𽒖
+    (=shuowen-jiguge	. 04801)	; 𽒖
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D84)	; 趄
       ))
@@ -960,7 +1256,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04802)	; &SW-JIGUGE-04802;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 16103)	; &SW-JIGUGE-16103;
+      ))
+    (=ucs		. #x3D497)	; 𽒗
+    (=shuowen-jiguge	. 04802)	; 𽒗
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27F50)	; 𧽐
       ))
@@ -974,7 +1279,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04803)	; &SW-JIGUGE-04803;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 11901)	; &SW-JIGUGE-11901;
+      ))
+    (=ucs		. #x3D498)	; 𽒘
+    (=shuowen-jiguge	. 04803)	; 𽒘
     (<-Small-Seal@shuowen
      ((=ucs		  . #x47D2)	; 䟒
       ))
@@ -988,7 +1302,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04804)	; &SW-JIGUGE-04804;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 23507)	; &SW-JIGUGE-23507;
+      ))
+    (=ucs		. #x3D499)	; 𽒙
+    (=shuowen-jiguge	. 04804)	; 𽒙
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8DA2)	; 趢
       ))
@@ -1002,7 +1325,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04805)	; &SW-JIGUGE-04805;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 17903)	; &SW-JIGUGE-17903;
+      ))
+    (=ucs		. #x3D49A)	; 𽒚
+    (=shuowen-jiguge	. 04805)	; 𽒚
     (<-Small-Seal@shuowen
      ((=ucs		  . #x47AD)	; 䞭
       ))
@@ -1016,7 +1348,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04806)	; &SW-JIGUGE-04806;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 23312)	; &SW-JIGUGE-23312;
+      ))
+    (=ucs		. #x3D49B)	; 𽒛
+    (=shuowen-jiguge	. 04806)	; 𽒛
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27ED5)	; 𧻕
       ))
@@ -1030,7 +1371,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04807)	; &SW-JIGUGE-04807;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 47517)	; &SW-JIGUGE-47517;
+      ))
+    (=ucs		. #x3D49C)	; 𽒜
+    (=shuowen-jiguge	. 04807)	; 𽒜
     (<-Small-Seal@shuowen
      ((=ucs		  . #x47A8)	; 䞨
       ))
@@ -1044,7 +1394,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04808)	; &SW-JIGUGE-04808;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 16207)	; &SW-JIGUGE-16207;
+      ))
+    (=ucs		. #x3D49D)	; 𽒝
+    (=shuowen-jiguge	. 04808)	; 𽒝
     (<-Small-Seal@shuowen
      ((=ucs		  . #x47BE)	; 䞾
       ))
@@ -1058,7 +1417,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04809)	; &SW-JIGUGE-04809;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 16505)	; &SW-JIGUGE-16505;
+      ))
+    (=ucs		. #x3D49E)	; 𽒞
+    (=shuowen-jiguge	. 04809)	; 𽒞
     (<-Small-Seal@shuowen
      ((=ucs		  . #x47B3)	; 䞳
       ))
@@ -1072,7 +1440,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04810)	; &SW-JIGUGE-04810;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 31800)	; &SW-JIGUGE-31800;
+      ))
+    (=ucs		. #x3D49F)	; 𽒟
+    (=shuowen-jiguge	. 04810)	; 𽒟
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27EC0)	; 𧻀
       )
@@ -1088,7 +1465,31 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04811)	; &SW-JIGUGE-04811;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 31715)	; &SW-JIGUGE-31715;
+      ))
+    (=ucs		. #x3D4A0)	; 𽒠
+    (<-Small-Seal@shuowen
+     ((=ucs		  . #x27F33)	; 𧼳
+      ))
+    ))
+(define-char
+  '((shuowen-radical	. 26)	; 走
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 19609)	; &SW-JIGUGE-19609;
+      ))
+    (=ucs		. #x3D4A1)	; 𽒡
+    (=shuowen-jiguge	. 04811)	; 𽒡
     (<-Small-Seal@shuowen
      ((=ucs		  . #x47CF)	; 䟏
       ))
@@ -1102,7 +1503,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04812)	; &SW-JIGUGE-04812;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 11609)	; &SW-JIGUGE-11609;
+      ))
+    (=ucs		. #x3D4A2)	; 𽒢
+    (=shuowen-jiguge	. 04812)	; 𽒢
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8DA1)	; 趡
       ))
@@ -1116,8 +1526,19 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04813)	; &SW-JIGUGE-04813;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 47007)	; &SW-JIGUGE-47007;
+      ))
+    (=ucs		. #x3D4A3)	; 𽒣
+    (=shuowen-jiguge	. 04813)	; 𽒣
     (<-Small-Seal@shuowen
+     ((=ucs		  . #x27F09)	; 𧼉
+      )
      ((=ucs		  . #x27EDA)	; 𧻚
       ))
     (->subsumptive
@@ -1130,7 +1551,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04814)	; &SW-JIGUGE-04814;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 27410)	; &SW-JIGUGE-27410;
+      ))
+    (=ucs		. #x3D4A4)	; 𽒤
+    (=shuowen-jiguge	. 04814)	; 𽒤
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27F4D)	; 𧽍
       ))
@@ -1144,7 +1574,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04815)	; &SW-JIGUGE-04815;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 23300)	; &SW-JIGUGE-23300;
+      ))
+    (=ucs		. #x3D4A5)	; 𽒥
+    (=shuowen-jiguge	. 04815)	; 𽒥
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27EF9)	; 𧻹
       ))
@@ -1158,7 +1597,8 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04816)	; &SW-JIGUGE-04816;
+    (=ucs		. #x3D4A6)	; 𽒦
+    (=shuowen-jiguge	. 04816)	; 𽒦
     (<-Small-Seal@shuowen
      ((=ucs		  . #x47C6)	; 䟆
       ))
@@ -1172,7 +1612,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04817)	; &SW-JIGUGE-04817;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 50122)	; &SW-JIGUGE-50122;
+      ))
+    (=ucs		. #x3D4A7)	; 𽒧
+    (=shuowen-jiguge	. 04817)	; 𽒧
     (<-Small-Seal@shuowen
      ((=ucs		  . #x27F6F)	; 𧽯
       ))
@@ -1186,7 +1635,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04818)	; &SW-JIGUGE-04818;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=ucs		  . #x3D4C8)	; 𽓈
+      ))
+    (=ucs		. #x3D4A8)	; 𽒨
+    (=shuowen-jiguge	. 04818)	; 𽒨
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8DA7)	; 趧
       ))
@@ -1200,7 +1658,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04819)	; &SW-JIGUGE-04819;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=shuowen-jiguge	  . 10018)	; &SW-JIGUGE-10018;
+      ))
+    (=ucs		. #x3D4A9)	; 𽒩
+    (=shuowen-jiguge	. 04819)	; 𽒩
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D92)	; 趒
       ))
@@ -1214,7 +1681,16 @@
     ))
 (define-char
   '((shuowen-radical	. 26)	; 走
-    (=shuowen-jiguge	. 04820)	; &SW-JIGUGE-04820;
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER LEFT TO RIGHT")
+      (=ucs		  . #x2FF0)	; ⿰
+      )
+     ((=ucs		  . #x3D453)	; 𽑓
+      )
+     ((=ucs		  . #x3D664)	; 𽙤
+      ))
+    (=ucs		. #x3D4AA)	; 𽒪
+    (=shuowen-jiguge	. 04820)	; 𽒪
     (<-Small-Seal@shuowen
      ((=ucs		  . #x8D76)	; 赶
       ))
