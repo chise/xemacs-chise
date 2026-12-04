@@ -2,6 +2,8 @@
 
 	* ShuoWen-SR049.el: Add UCS code-points.
 
+	* ShuoWen-SR038.el: Add UCS code-points.
+
 2026-11-29  MORIOKA Tomohiko  <tomo.git@chise.org>
 
 	* ShuoWen-SR026.el: Add UCS code-points.
@@ -31,6 +33,42 @@
 	* ShuoWen-SR042.el: Add UCS code-points.
 
 	* ShuoWen-SR041.el: Add UCS code-points.
+
+2026-11-20  MORIOKA Tomohiko  <tomo.git@chise.org>
+
+	* Ideograph-R060-Step.el (U-000224C9): Add `<-formed' for U+8FD4.
+
+2026-11-17  MORIOKA Tomohiko  <tomo.git@chise.org>
+
+	* Ideograph-R072-Sun.el (U+65E6): Add `<-denotational@usage' for
+	BUCS+65E6; apply new conventions for glyph granularity.
+	(U+65E7): Add `<-denotational@usage' for BUCS+820A and
+	A2-DJT-09619; apply new conventions for glyph granularity.
+	(A-U+65E7-itaiji-002): New abstract node.
+	(U+65E7-itaiji-002): Add `<-denotational' for A-U+65E7-itaiji-002.
+	(U+65F3): Add `<-denotational@usage' for A2-DJT-04463 and
+	BUCS+7684; apply new conventions for glyph granularity.
+	(U-0002B81E): New character.
+	(U+6624): Apply new conventions for glyph granularity.
+	(U+6631): Add `<-denotational@usage' for BUCS+6631; apply new
+	conventions for glyph granularity.
+	(U+6652): Add `<-denotational@usage' for BUCS+66EC and BUCS+6652;
+	apply new conventions for glyph granularity.
+	(U-000231DA): Use `->denotational' and `->subsumptive'.
+	(U-000231CE): New character.
+	(U-000231D1): New character.
+	(U-0002D9AE): New character.
+	(U-00032930): New character.
+	(U-000318AC): New character.
+	(U-000232E1): New character.
+	(U+66EC): Add `<-denotational@usage' for BUCS+66EC; apply new
+	conventions for glyph granularity.
+	(U-0002AC54): New character.
+	(BUCS+65E6): New abstract node; unify A2-DJT-04447.
+	(A2-DJT-04463): New abstract node.
+	(BUCS+6631): New abstract node; unify A2-DJT-04514.
+	(BUCS+66EC): New abstract node; unify A2-DJT-04646.
+	(BUCS+6652): New abstract node; unify A2-DJT-14915.
 
 2026-11-17  MORIOKA Tomohiko  <tomo.git@chise.org>
 
