@@ -8761,11 +8761,65 @@
   '((ideographic-radical . 29)	; ⼜
     (ideographic-strokes . 11)
     (total-strokes	 . 13)
-    (hanyu-dazidian	1 400 12)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER ABOVE TO BELOW")
+      (=ucs		  . #x2FF1)	; ⿱
+      )
+     ((=ucs		  . #x200EC)	; 𠃬
+      )
+     ((=ucs		  . #x53F9)	; 叹
+      ))
+    (sound@ja/on	"zyu")
     (=ucs		. #x20B75)	; 𠭵
+    ))
+(define-char
+  '((<-denotational
+     ((=ucs		  . #x20B75)	; 𠭵
+      ))
+    (ideographic-radical . 29)	; ⼜
+    (ideographic-strokes . 11)
+    (total-strokes	 . 13)
+    (hanyu-dazidian	1 400 12)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER ABOVE TO BELOW")
+      (=ucs		  . #x2FF1)	; ⿱
+      )
+     ((=ucs@iso		  . #x200EC)	; &CDP-88E3;
+      (=big5-cdp	  . #x88E3)	; &CDP-88E3;
+      )
+     ((=ucs		  . #x53F9)	; 叹
+      ))
+    (=ucs@iso		. #x20B75)	; &MJ032076;
+    (=mj		. 032076)	; &MJ032076;
     (=cns11643-6	. #x4728)	; &I-C6-4728; [39-08]
+    (=koseki		. 037170)	; &MJ032076;
     (=daikanwa		. 03201)	; &I-M-03201;
-    (=hanziku-1		. #xF85F)	; &I-HZK01-F85F;
+    (<-ancient
+     ((=ucs@unicode	  . #x58FD)	; &AJ1-04537;
+      (=adobe-japan1-0	  . 04537)	; &AJ1-04537;
+      (=daikanwa	  . 05672)	; &I-M-05672;
+      ))
+    (<-ancient*sources
+     zihui-bu daikanwa)
+    (->subsumptive
+     ((==daikanwa	  . 03201)	; &g2-M-03201;
+      )
+     ((==ucs@iso	  . #x20B75)	; &g2-MJ032076;
+      (==mj		  . 032076)	; &g2-MJ032076;
+      (==koseki		  . 037170)	; &g2-MJ032076;
+      (->subsumptive
+       ((===mj		    . 032076)	; &R-MJ032076;
+	)
+       ((===ucs@iso	    . #x20B75)	; &R-U-00020B75;
+	)
+       ((=hanziku-1	    . #xF85F)	; &HZK01-F85F;
+	)
+       ((===chise-kangxi@kokusho-200014683 . #x0AC2)	; &R-CHISE-KX-NK1-02754;
+	))
+      )
+     ((==ucs@cns	  . #x20B75)	; &g2-CU+20B75;
+      (==cns11643-6	  . #x4728)	; &g2-CU+20B75; [39-08]
+      ))
     ))
 (define-char
   '((ideographic-radical . 29)	; ⼜
