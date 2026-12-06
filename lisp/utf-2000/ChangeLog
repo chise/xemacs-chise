@@ -1,3 +1,60 @@
+2026-12-03  MORIOKA Tomohiko  <tomo.git@chise.org>
+
+	* ShuoWen-SR050.el: Add UCS code-points.
+
+	* ShuoWen-SR033.el: Add UCS code-points.
+
+2026-12-02  MORIOKA Tomohiko  <tomo.git@chise.org>
+
+	* Ideograph-R064-Hand.el (U-0002D80D): Add
+	`<-denotational@component' for A-compU+6208; apply new conventions
+	for glyph granularity.
+	(A-compU+625F): New abstract node.
+	(U+625F): Add `<-denotational' for A-compU+625F; add
+	`<-denotational@usage' for A2-DJT-03673; apply new conventions for
+	glyph granularity.
+	(U-00022A72): Add `<-denotational' for A-compU+625F; apply new
+	conventions for glyph granularity.
+	(U-00022A75): New character; use `<-denotational' for
+	A-IWDSU+22A7D.
+	(U-00022A7D): New character; use `<-denotational' for
+	A-IWDSU+22A7D.
+	(A-IWDSU+22A7D): New abstract node.
+	(CB10941): New character; use `<-denotational' for A-IWDSU+22A7D.
+	(U+6272): Apply new conventions for glyph granularity.
+	(U+62EA): Apply new conventions for glyph granularity.
+	(U+39E4): Use `->denotational' and `->subsumptive'.
+	(U+6304): Apply new conventions for glyph granularity.
+	(U+39EA): Apply new conventions for glyph granularity.
+	(A-IWDSU+39DE): New abstract node.
+	(U-00022B0C): New character; use `<-denotational' for
+	A-IWDSU+39DE.
+	(U+39DE): Add `<-denotational' for A-IWDSU+39DE; add
+	`<-denotational@usage' for A2-DJT-03750; apply new conventions for
+	glyph granularity.
+	(U-00022B18): New character.
+	(U-00022B23): New character.
+	(U+6366): Apply new conventions for glyph granularity.
+	(U-00022C15): Add `<-ancient' for U-00028659 and U+9077.
+	(U+640D): Add `<-denotational@usage' for BUCS+640D; add
+	`ideographic-structure'.
+	(UU+640D): Unify DJT-03939.
+	(M-12760): Unify MJ037020 and KOSEKI-143110.
+	(U+3A52): Use `->denotational' and `->subsumptive'.
+	(U+64D2): Add `<-denotational@usage' for BUCS+64D2; apply new
+	conventions for glyph granularity.
+	(U-00022DDA): Apply new conventions for glyph granularity.
+	(U-00022E2F): Apply new conventions for glyph granularity.
+	(U+3A74): Add `<-denotational@usage' for A2-DJT-04190; use
+	`->subsumptive'.
+	(U+652B): Add `<-denotational@usage' for BUCS+652B; apply new
+	conventions for glyph granularity.
+	(A2-DJT-03673): New abstract node.
+	(A2-DJT-03750): New abstract node.
+	(BUCS+640D): New abstract node; unify A2-DJT-03939.
+	(BUCS+64D2): New abstract node; unify A2-DJT-04096.
+	(BUCS+652B): New abstract node; unify A2-DJT-04210.
+
 2026-11-30  MORIOKA Tomohiko  <tomo.git@chise.org>
 
 	* ShuoWen-SR049.el: Add UCS code-points.
