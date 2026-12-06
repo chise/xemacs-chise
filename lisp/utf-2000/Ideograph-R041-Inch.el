@@ -834,7 +834,7 @@
     ))
 (define-char
   '((<-denotational@usage
-     ((==>daijiten	  . 01913)	; &A2-DJT-01913;
+     ((==>ucs@bucs	  . #x58FD)	; &BUCS+58FD;
       ))
     (ideographic-radical . 41)	; ⼨
     (ideographic-strokes . 4)
