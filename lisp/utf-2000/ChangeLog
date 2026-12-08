@@ -1,3 +1,8 @@
+2026-12-05  MORIOKA Tomohiko  <tomo.git@chise.org>
+
+	* Ideograph-R029-Again.el (U-00020B75): Apply new conventions for
+	glyph granularity.
+
 2026-12-03  MORIOKA Tomohiko  <tomo.git@chise.org>
 
 	* ShuoWen-SR050.el: Add UCS code-points.
