@@ -17,6 +17,9 @@
   '((shuowen-radical	. 253)	; 禾
     (=shuowen-jiguge	. 23509)	; &SW-JIGUGE-23509;
     (<-Small-Seal@shuowen
+     ((=ucs		  . #x79C0)	; 秀
+      ))
+    (<-Small-Seal@shuowen/mpsuzuki
      ((=ucs		  . #x79C2)	; 秂
       ))
     (->subsumptive
