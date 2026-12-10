@@ -1,3 +1,9 @@
+2026-12-07  MORIOKA Tomohiko  <tomo.git@chise.org>
+
+	* ShuoWen-SR051.el: Add UCS code-points.
+
+	* ShuoWen-SR040.el: Add UCS code-points.
+
 2026-12-05  MORIOKA Tomohiko  <tomo.git@chise.org>
 
 	* Ideograph-R029-Again.el (U-00020B75): Apply new conventions for
