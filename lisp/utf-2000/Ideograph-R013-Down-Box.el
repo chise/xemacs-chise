@@ -4565,6 +4565,36 @@
     ))
 (define-char
   '((ideographic-radical . 13)	; ⼌
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER SURROUND FROM ABOVE")
+      (=ucs		  . #x2FF5)	; ⿵
+      )
+     ((=ucs		  . #x5182)	; 冂
+      )
+     ((=ucs		  . #x593B)	; 夻
+      ))
+    (=>ucs-itaiji-002	. #x518F)	; &A-U-i002+518F;
+    ))
+(define-char
+  '((<-denotational
+     ((=>ucs-itaiji-002	  . #x518F)	; &A-U-i002+518F;
+      ))
+    (ideographic-radical . 13)	; ⼌
+    (ideographic-strokes . 6)
+    (total-strokes	 . 8)
+    (ideographic-structure
+     ((name . "IDEOGRAPHIC DESCRIPTION CHARACTER SURROUND FROM ABOVE")
+      (=ucs		  . #x2FF5)	; ⿵
+      )
+     ((=ucs		  . #x5182)	; 冂
+      )
+     ((=ucs@unicode	  . #x593B)	; &UU+593B;
+      (=gb12345		  . #x7D6D)	; &UU+593B; [93-77]
+      ))
+    (=ucs-itaiji-002	. #x518F)	; &U-i002+518F;
+    ))
+(define-char
+  '((ideographic-radical . 13)	; ⼌
     (ideographic-strokes . 6)
     (total-strokes	 . 8)
     (ideographic-structure
