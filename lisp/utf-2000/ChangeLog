@@ -1,3 +1,9 @@
+2026-12-15  MORIOKA Tomohiko  <tomo.git@chise.org>
+
+	* ShuoWen-SR053.el: Add UCS code-points.
+
+	* ShuoWen-SR052.el: Add UCS code-points.
+
 2026-12-07  MORIOKA Tomohiko  <tomo.git@chise.org>
 
 	* ShuoWen-SR051.el: Add UCS code-points.
