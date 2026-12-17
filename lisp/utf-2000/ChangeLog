@@ -1,8 +1,14 @@
 2026-12-15  MORIOKA Tomohiko  <tomo.git@chise.org>
 
+	* ShuoWen-SR054.el: Add UCS code-points.
+
 	* ShuoWen-SR053.el: Add UCS code-points.
 
 	* ShuoWen-SR052.el: Add UCS code-points.
+
+2026-12-13  MORIOKA Tomohiko  <tomo.git@chise.org>
+
+	* Ideograph-R005-Second.el (U-000200DA): New character.
 
 2026-12-07  MORIOKA Tomohiko  <tomo.git@chise.org>
 

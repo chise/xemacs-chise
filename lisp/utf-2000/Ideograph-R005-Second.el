@@ -1901,6 +1901,15 @@
       ))
     ))
 (define-char
+  '((ideographic-radical . 5)	; ⼄
+    (ideographic-strokes . 3)
+    (total-strokes	 . 4)
+    (=ucs		. #x200DA)	; 𠃚
+    (->subsumptive
+     ((==ucs@iso	  . #x200DA)	; &g2-IU-000200DA;
+      ))
+    ))
+(define-char
   '((<-denotational
      ((=>ucs@cognate	  . #x200DB)	; &A-cgnU+200DB;
       ))

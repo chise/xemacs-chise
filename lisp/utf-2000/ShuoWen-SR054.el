@@ -1,7 +1,8 @@
 ;; -*- coding: utf-8-mcs-er -*-
 (define-char
   '((shuowen-radical	. 54)	; 十
-    (=shuowen-jiguge	. 06909)	; &SW-JIGUGE-06909;
+    (=ucs		. #x3D67E)	; 𽙾
+    (=shuowen-jiguge	. 06909)	; 𽙾
     (<-Small-Seal@shuowen
      ((=ucs		  . #x5341)	; 十
       ))
@@ -15,7 +16,8 @@
     ))
 (define-char
   '((shuowen-radical	. 54)	; 十
-    (=shuowen-jiguge	. 06910)	; &SW-JIGUGE-06910;
+    (=ucs		. #x3D67F)	; 𽙿
+    (=shuowen-jiguge	. 06910)	; 𽙿
     (<-Small-Seal@shuowen
      ((=ucs		  . #x4E08)	; 丈
       ))
@@ -29,7 +31,8 @@
     ))
 (define-char
   '((shuowen-radical	. 54)	; 十
-    (=shuowen-jiguge	. 06911)	; &SW-JIGUGE-06911;
+    (=ucs		. #x3D680)	; 𽚀
+    (=shuowen-jiguge	. 06911)	; 𽚀
     (<-Small-Seal@shuowen
      ((=ucs		  . #x5343)	; 千
       ))
@@ -43,7 +46,8 @@
     ))
 (define-char
   '((shuowen-radical	. 54)	; 十
-    (=shuowen-jiguge	. 06912)	; &SW-JIGUGE-06912;
+    (=ucs		. #x3D681)	; 𽚁
+    (=shuowen-jiguge	. 06912)	; 𽚁
     (<-Small-Seal@shuowen
      ((=ucs		  . #x80B8)	; 肸
       ))
@@ -57,7 +61,8 @@
     ))
 (define-char
   '((shuowen-radical	. 54)	; 十
-    (=shuowen-jiguge	. 06913)	; &SW-JIGUGE-06913;
+    (=ucs		. #x3D682)	; 𽚂
+    (=shuowen-jiguge	. 06913)	; 𽚂
     (<-Small-Seal@shuowen
      ((=ucs		  . #x5359)	; 卙
       ))
@@ -71,7 +76,8 @@
     ))
 (define-char
   '((shuowen-radical	. 54)	; 十
-    (=shuowen-jiguge	. 06914)	; &SW-JIGUGE-06914;
+    (=ucs		. #x3D683)	; 𽚃
+    (=shuowen-jiguge	. 06914)	; 𽚃
     (<-Small-Seal@shuowen
      ((=ucs		  . #x535A)	; 博
       ))
@@ -85,7 +91,8 @@
     ))
 (define-char
   '((shuowen-radical	. 54)	; 十
-    (=shuowen-jiguge	. 07000)	; &SW-JIGUGE-07000;
+    (=ucs		. #x3D684)	; 𽚄
+    (=shuowen-jiguge	. 07000)	; 𽚄
     (<-Small-Seal@shuowen
      ((=ucs		  . #x3539)	; 㔹
       ))
@@ -99,7 +106,8 @@
     ))
 (define-char
   '((shuowen-radical	. 54)	; 十
-    (=shuowen-jiguge	. 07001)	; &SW-JIGUGE-07001;
+    (=ucs		. #x3D685)	; 𽚅
+    (=shuowen-jiguge	. 07001)	; 𽚅
     (<-Small-Seal@shuowen
      ((=ucs		  . #x5EFF)	; 廿
       ))
@@ -113,7 +121,8 @@
     ))
 (define-char
   '((shuowen-radical	. 54)	; 十
-    (=shuowen-jiguge	. 07002)	; &SW-JIGUGE-07002;
+    (=ucs		. #x3D686)	; 𽚆
+    (=shuowen-jiguge	. 07002)	; 𽚆
     (<-Small-Seal@shuowen
      ((=ucs		  . #x209AB)	; 𠦫
       ))
