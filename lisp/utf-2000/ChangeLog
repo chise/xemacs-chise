@@ -1,3 +1,14 @@
+2026-12-19  MORIOKA Tomohiko  <tomo.git@chise.org>
+
+	* ShuoWen-SR055.el: Add UCS code-points.
+
+2026-12-15  MORIOKA Tomohiko  <tomo.git@chise.org>
+
+	* Ideograph-R013-Down-Box.el (A-U+518F-itaiji-002): New abstract
+	node.
+	(U+518F-itaiji-002): New character; use `<-denotational' for
+	A-U+518F-itaiji-002.
+
 2026-12-15  MORIOKA Tomohiko  <tomo.git@chise.org>
 
 	* ShuoWen-SR054.el: Add UCS code-points.

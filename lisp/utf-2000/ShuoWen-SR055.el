@@ -1,8 +1,11 @@
 ;; -*- coding: utf-8-mcs-er -*-
 (define-char
   '((shuowen-radical	. 55)	; 卅
-    (=shuowen-jiguge	. 07003)	; &SW-JIGUGE-07003;
+    (=ucs		. #x3D687)	; 𽚇
+    (=shuowen-jiguge	. 07003)	; 𽚇
     (<-Small-Seal@shuowen
+     ((=ucs		  . #x20983)	; 𠦃
+      )
      ((=ucs		  . #x5345)	; 卅
       ))
     (->subsumptive
@@ -15,7 +18,8 @@
     ))
 (define-char
   '((shuowen-radical	. 55)	; 卅
-    (=shuowen-jiguge	. 07004)	; &SW-JIGUGE-07004;
+    (=ucs		. #x3D688)	; 𽚈
+    (=shuowen-jiguge	. 07004)	; 𽚈
     (<-Small-Seal@shuowen
      ((=ucs		  . #x4E16)	; 世
       )
